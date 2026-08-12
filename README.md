@@ -16,6 +16,7 @@ Replaces classic wolves with the 24w10a+ variants and gives tamed wolves more he
 [![Modrinth](https://img.shields.io/modrinth/v/wolfport?label=Modrinth&logo=modrinth)](https://modrinth.com/mod/wolfport)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Wolren/WolfPort/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Wolren/WolfPort)
 [![Socket](https://img.shields.io/badge/Socket-Supply%20Chain%20Security-333?logo=socketdotdev)](https://socket.dev)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Wolren-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/wolren)
 
 </div>
 
